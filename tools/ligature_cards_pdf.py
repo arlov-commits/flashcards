@@ -1,6 +1,7 @@
 # ligature_cards_pdf.py
-# Version 1.2 (v1.1: Tiro Devanagari Sanskrit, `render` column, no corner marks; v1.2: read-it stack only by default,
-#   per Xiu 2026-11-29; add --both to also print the write-it stack)
+# Version 1.3 (v1.1: Tiro Devanagari Sanskrit, `render` column, no corner marks; v1.2: read-it stack only by default,
+#   per Xiu 2026-11-29; add --both to also print the write-it stack; v1.3: spelled-out line 20% from the bottom,
+#   medium-dark grey)
 # Prints double-sided Leitner cards for the Reading Sanskrit Devanāgarī ligatures (App. 3.3) and numerals (App. 3.2).
 # Each CSV row gives two cards; all A cards print first, then all B cards from a fresh sheet, so they cut into two stacks:
 #   A "read it":  front = Devanāgarī (large, centred on its ink)  ->  back = IAST (italic 15 pt, as the MSOD Pāli deck)
@@ -103,6 +104,8 @@ rows = list(csv.DictReader(open(src, encoding="utf-8-sig")))
 BIG = 44          # Devanāgarī face size, pt (shrinks to fit)
 IAST = 15         # as the MSOD Pāli lemma
 SPELL = 15        # spelled-out cluster, pt
+SPELL_Y = 0.20    # read-it backs: spelled-out line centred this far up from the card's bottom edge
+SPELL_GRAY = 0.45 # spelled-out line: medium-dark grey (0 = black)
 box_w, box_h = (CARD_W - 2 * PAD) * mm, (CARD_H - 2 * PAD - 3.0) * mm
 
 
@@ -132,13 +135,11 @@ def back(c, x, y, r, kind):
     cx = (x + CARD_W / 2) * mm
     spell = r["components"].replace(" + ", "\u2002+\u2002")
     if kind == "A":
-        # IAST on top, spelled-out cluster below; the pair centred as a block
+        # IAST centred on the card; spelled-out cluster centred 20% up from the bottom edge (Xiu, 2026-11-29)
         if spell:
-            ss, sh = deva_size(spell, SPELL, box_w, box_h * 0.4)
-            block = IAST * 0.75 + 5 * mm + sh
-            top = (y + CARD_H / 2 + 1.0) * mm + block / 2
-            draw_iast(c, r["iast"], cx, top - IAST * 0.75)
-            draw_deva(c, spell, cx, top - IAST * 0.75 - 5 * mm - sh / 2, ss, gray=0.3)
+            ss, _ = deva_size(spell, SPELL, box_w, box_h * 0.4)
+            draw_iast(c, r["iast"], cx, (y + CARD_H / 2) * mm - IAST * 0.3)
+            draw_deva(c, spell, cx, (y + CARD_H * SPELL_Y) * mm, ss, gray=SPELL_GRAY)
         else:
             draw_iast(c, r["iast"], cx, (y + CARD_H / 2 + 1.0) * mm - 22 * 0.3)
     else:
@@ -148,7 +149,7 @@ def back(c, x, y, r, kind):
             gap = 6 * mm
             top = (y + CARD_H / 2 + 1.0) * mm + (bh + gap + sh) / 2
             draw_deva(c, r["render"], cx, top - bh / 2, bs)
-            draw_deva(c, spell, cx, top - bh - gap - sh / 2, ss, gray=0.3)
+            draw_deva(c, spell, cx, top - bh - gap - sh / 2, ss, gray=SPELL_GRAY)
         else:
             s, _ = deva_size(r["render"], BIG, box_w, box_h)
             draw_deva(c, r["render"], cx, (y + CARD_H / 2 + 1.0) * mm, s)

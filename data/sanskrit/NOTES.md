@@ -28,8 +28,8 @@ Leitner cards for Luke Gibson, *Reading Sanskrit* (Columbia UP, 2025), Appendix 
   backs mirrored, print duplex FLIP ON SHORT EDGE. Black and white.
 - One direction only (Xiu, 2026-11-29): the A "read it" stack, 9 sheets / 18 pages. The B "write it" stack is
   still in the script behind `--both` (it then follows A from a fresh sheet, pp. 19–36).
-  A "read it" (PDF pp. 1–18, sheets 1–9): front = Devanāgarī, large, centred on its ink -> back = IAST + spelled-out
-  cluster (e.g. क् + ष for kṣa). Numerals: front १ -> back 1.
+  A "read it" (PDF pp. 1–18, sheets 1–9): front = Devanāgarī, large, centred on its ink -> back = IAST, centred, + spelled-out
+  cluster (e.g. क् + ष for kṣa) in medium-dark grey (0.45), centred 20% up from the bottom edge (Xiu, 2026-11-29). Numerals: front १ -> back 1.
   B "write it" (only with --both; pp. 19–36): front = IAST -> back = Devanāgarī + spelled-out cluster.
   The last sheet of each stack holds 15 cards (143 = 8 x 16 + 15).
 - No corner marks on either side (Xiu, 2026-11-29: no class tag, no audit mark).
