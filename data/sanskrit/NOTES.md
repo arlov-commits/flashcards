@@ -11,6 +11,8 @@ Leitner cards for Luke Gibson, *Reading Sanskrit* (Columbia UP, 2025), Appendix 
   `python3 -I tools/ligature_rows.py <Reading_Sanskrit_-_Appendix_3_Resources.pdf> data/sanskrit/devanagari-ligatures.csv`
 - `tools/ligature_cards_pdf.py` — prints the cards (needs `pip install uharfbuzz`; ReportLab alone cannot shape Indic).
   `python3 -I tools/ligature_cards_pdf.py data/sanskrit/devanagari-ligatures.csv <TiroDevanagariSanskrit-Regular.ttf> out.pdf`
+- `tools/ligature_audit.py` — end-to-end audit of the printed PDF (data, shaping, front/back pairing, book glyphs).
+  `python3 -I tools/ligature_audit.py data/sanskrit/devanagari-ligatures.csv <font.ttf> <cards.pdf> <appendix3.pdf> <outdir>`
 - `tools/proof_grid.py` — the list in the book's own 6-per-row grid, in the card font, for eye comparison with the page.
 
 ## Inputs (for re-running)
@@ -46,6 +48,19 @@ Leitner cards for Luke Gibson, *Reading Sanskrit* (Columbia UP, 2025), Appendix 
 - C3, cards: pages 1, 2, 18, 20 rendered and inspected; pairing logic (column-first fronts, mirrored backs) is the
   same code as tools/term_cards_pdf.py, whose printed output was position-checked on 2026-11-14. This deck's PDF has
   not had its own position check (Devanāgarī is drawn as outlines, so there is no text layer to check by).
+
+- C4, full audit of the printed read-it PDF (v1.3 layout), 2026-11-29, `tools/ligature_audit.py`:
+  D: the 133 IAST labels equal the book's text layer in the same order; `render` minus ZWJ and `components` minus
+  " + " both equal `deva` for all 143 rows. S: every `render` shapes in Tiro with no .notdef and no visible virāma
+  glyph (dHalant etc.), i.e. every cluster forms a real conjunct. P: each front glyph was cropped from the rendered
+  PDF and matched by image against all 143 glyphs drawn alone; 142/143 best-matched the row whose IAST is printed on
+  the mirrored back, all 143 backs present and distinct. The one non-match was sra, tied with sna (IoU 0.90 each):
+  स्र and स्न differ only in the final stroke (diagonal ra-stroke vs na loop); checked by eye at 600 dpi, the card
+  shows स्र, and the book draws the same two forms the same way. B: each card glyph set beside the book's own glyph
+  (cropped from p. 3 / p. 2 by text-layer word boxes), all 143 pairs reviewed by eye in the montage: every one has
+  the same structure (stacking vs half letter, subscript forms, ś and r forms). Lowest image scores were crop
+  artifacts (ntya, crop missed the glyph; re-checked at 600 dpi) or Tiro's stroke style in the ha-clusters
+  (hla, hva, hṇa, hra), not different forms.
 
 ## Print
 - Delivered 2026-11-29 as Reading-Sanskrit-ligatures-numerals-cards.pdf (regenerable from the commands above;
