@@ -1,0 +1,144 @@
+﻿id,kind,group,iast,deva,render,components,source,checked
+L001,ligature,1,kka,क्क,क्क,क् + क,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L002,ligature,1,kta,क्त,क्‍त,क् + त,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L003,ligature,1,ktva,क्त्व,क्‍त्व,क् + त् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L004,ligature,1,kna,क्न,क्न,क् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L005,ligature,1,kya,क्य,क्य,क् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L006,ligature,1,kra,क्र,क्र,क् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L007,ligature,1,kla,क्ल,क्‍ल,क् + ल,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L008,ligature,1,kva,क्व,क्व,क् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L009,ligature,1,kṣa,क्ष,क्ष,क् + ष,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L010,ligature,1,kṣya,क्ष्य,क्ष्य,क् + ष् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L011,ligature,1,ksa,क्स,क्स,क् + स,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L012,ligature,1,khya,ख्य,ख्य,ख् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L013,ligature,1,gja,ग्ज,ग्‍ज,ग् + ज,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L014,ligature,1,gdha,ग्ध,ग्ध,ग् + ध,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L015,ligature,1,gdhva,ग्ध्व,ग्ध्व,ग् + ध् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L016,ligature,1,gna,ग्न,ग्न,ग् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L017,ligature,1,gya,ग्य,ग्य,ग् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L018,ligature,1,gra,ग्र,ग्र,ग् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L019,ligature,1,grya,ग्र्य,ग्र्य,ग् + र् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L020,ligature,1,ghna,घ्न,घ्न,घ् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L021,ligature,1,ghra,घ्र,घ्र,घ् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L022,ligature,1,ṅka,ङ्क,ङ्क,ङ् + क,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L023,ligature,1,ṅga,ङ्ग,ङ्ग,ङ् + ग,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L024,ligature,1,ṅgha,ङ्घ,ङ्घ,ङ् + घ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L025,ligature,2,cca,च्च,च्‍च,च् + च,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L026,ligature,2,ccha,च्छ,च्छ,च् + छ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L027,ligature,2,cya,च्य,च्य,च् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L028,ligature,2,chra,छ्र,छ्र,छ् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)","PDF text layer reads 'छ्रर'; generated kept, verified by eye on the page image"
+L029,ligature,2,jja,ज्ज,ज्ज,ज् + ज,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L030,ligature,2,jña,ज्ञ,ज्ञ,ज् + ञ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L031,ligature,2,jya,ज्य,ज्य,ज् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L032,ligature,2,jra,ज्र,ज्र,ज् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L033,ligature,2,ñca,ञ्च,ञ्च,ञ् + च,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L034,ligature,2,ñja,ञ्ज,ञ्ज,ञ् + ज,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L035,ligature,3,ṭṭa,ट्ट,ट्ट,ट् + ट,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L036,ligature,3,ḍhya,ढ्य,ढ्य,ढ् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L037,ligature,3,ṇṭa,ण्ट,ण्ट,ण् + ट,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L038,ligature,3,ṇḍa,ण्ड,ण्ड,ण् + ड,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L039,ligature,3,ṇṇa,ण्ण,ण्ण,ण् + ण,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L040,ligature,3,ṇya,ण्य,ण्य,ण् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L041,ligature,4,tta,त्त,त्त,त् + त,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L042,ligature,4,ttya,त्त्य,त्त्य,त् + त् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L043,ligature,4,ttva,त्त्व,त्त्व,त् + त् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L044,ligature,4,ttha,त्थ,त्थ,त् + थ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L045,ligature,4,tna,त्न,त्न,त् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L046,ligature,4,tma,त्म,त्म,त् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L047,ligature,4,tmya,त्म्य,त्म्य,त् + म् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L048,ligature,4,tya,त्य,त्य,त् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L049,ligature,4,tra,त्र,त्र,त् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L050,ligature,4,trya,त्र्य,त्र्य,त् + र् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L051,ligature,4,tva,त्व,त्व,त् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L052,ligature,4,tsa,त्स,त्स,त् + स,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L053,ligature,4,thya,थ्य,थ्य,थ् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L054,ligature,4,dga,द्ग,द्ग,द् + ग,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L055,ligature,4,dda,द्द,द्द,द् + द,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L056,ligature,4,ddha,द्ध,द्ध,द् + ध,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L057,ligature,4,dba,द्ब,द्ब,द् + ब,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L058,ligature,4,dbra,द्ब्र,द्ब्र,द् + ब् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L059,ligature,4,dbha,द्भ,द्भ,द् + भ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L060,ligature,4,dbhya,द्भ्य,द्भ्य,द् + भ् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L061,ligature,4,dma,द्म,द्म,द् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L062,ligature,4,dya,द्य,द्य,द् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L063,ligature,4,dra,द्र,द्र,द् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L064,ligature,4,drya,द्र्य,द्र्य,द् + र् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L065,ligature,4,dva,द्व,द्व,द् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L066,ligature,4,dhna,ध्न,ध्न,ध् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L067,ligature,4,dhya,ध्य,ध्य,ध् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L068,ligature,4,dhra,ध्र,ध्र,ध् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L069,ligature,4,nta,न्त,न्त,न् + त,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L070,ligature,4,ntya,न्त्य,न्त्य,न् + त् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L071,ligature,4,ntra,न्त्र,न्त्र,न् + त् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L072,ligature,4,nda,न्द,न्द,न् + द,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L073,ligature,4,ndha,न्ध,न्ध,न् + ध,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L074,ligature,4,nna,न्न,न्न,न् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L075,ligature,4,nma,न्म,न्म,न् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L076,ligature,4,nya,न्य,न्य,न् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L077,ligature,5,pta,प्त,प्‍त,प् + त,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L078,ligature,5,pna,प्न,प्न,प् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L079,ligature,5,pya,प्य,प्य,प् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L080,ligature,5,pra,प्र,प्र,प् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L081,ligature,5,pla,प्ल,प्ल,प् + ल,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L082,ligature,5,bda,ब्द,ब्द,ब् + द,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L083,ligature,5,bdha,ब्ध,ब्ध,ब् + ध,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L084,ligature,5,bdhva,ब्ध्व,ब्ध्व,ब् + ध् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L085,ligature,5,bya,ब्य,ब्य,ब् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L086,ligature,5,bra,ब्र,ब्र,ब् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L087,ligature,5,bhya,भ्य,भ्य,भ् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L088,ligature,5,bhra,भ्र,भ्र,भ् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L089,ligature,5,mna,म्न,म्न,म् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L090,ligature,5,mba,म्ब,म्ब,म् + ब,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L091,ligature,5,mbha,म्भ,म्भ,म् + भ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L092,ligature,5,mma,म्म,म्म,म् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L093,ligature,5,mya,म्य,म्य,म् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L094,ligature,5,mra,म्र,म्र,म् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L095,ligature,6,lpa,ल्प,ल्प,ल् + प,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L096,ligature,6,lya,ल्य,ल्य,ल् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L097,ligature,6,lla,ल्ल,ल्‍ल,ल् + ल,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L098,ligature,6,lva,ल्व,ल्व,ल् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L099,ligature,6,vya,व्य,व्य,व् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L100,ligature,6,vra,व्र,व्र,व् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L101,ligature,7,śca,श्च,श्च,श् + च,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L102,ligature,7,śya,श्य,श्य,श् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L103,ligature,7,śra,श्र,श्र,श् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L104,ligature,7,śla,श्ल,श्ल,श् + ल,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L105,ligature,7,śva,श्व,श्व,श् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L106,ligature,7,ṣṭa,ष्ट,ष्ट,ष् + ट,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L107,ligature,7,ṣṭya,ष्ट्य,ष्ट्य,ष् + ट् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L108,ligature,7,ṣṭra,ष्ट्र,ष्ट्र,ष् + ट् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)","PDF text layer reads 'ष्ट्रर'; generated kept, verified by eye on the page image"
+L109,ligature,7,ṣṭva,ष्ट्व,ष्ट्व,ष् + ट् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L110,ligature,7,ṣṭha,ष्ठ,ष्ठ,ष् + ठ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L111,ligature,7,ṣṇa,ष्ण,ष्ण,ष् + ण,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L112,ligature,7,ṣṇya,ष्ण्य,ष्ण्य,ष् + ण् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L113,ligature,7,ṣpa,ष्प,ष्प,ष् + प,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L114,ligature,7,ṣya,ष्य,ष्य,ष् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L115,ligature,7,ṣva,ष्व,ष्व,ष् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L116,ligature,7,ska,स्क,स्क,स् + क,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L117,ligature,7,sta,स्त,स्त,स् + त,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L118,ligature,7,stya,स्त्य,स्त्य,स् + त् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L119,ligature,7,stra,स्त्र,स्त्र,स् + त् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L120,ligature,7,sna,स्न,स्न,स् + न,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L121,ligature,7,snya,स्न्य,स्न्य,स् + न् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L122,ligature,7,spa,स्प,स्प,स् + प,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L123,ligature,7,spha,स्फ,स्फ,स् + फ,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L124,ligature,7,sma,स्म,स्म,स् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L125,ligature,7,sya,स्य,स्य,स् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L126,ligature,7,sra,स्र,स्र,स् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L127,ligature,7,sva,स्व,स्व,स् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L128,ligature,7,hṇa,ह्ण,ह्ण,ह् + ण,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L129,ligature,7,hma,ह्म,ह्म,ह् + म,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L130,ligature,7,hya,ह्य,ह्य,ह् + य,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L131,ligature,7,hra,ह्र,ह्र,ह् + र,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L132,ligature,7,hla,ह्ल,ह्ल,ह् + ल,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+L133,ligature,7,hva,ह्व,ह्व,ह् + व,"Gibson, Reading Sanskrit, App. 3.3 (PDF p. 3)",matches PDF text layer
+N01,numeral,0,1,१,१,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N02,numeral,0,2,२,२,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N03,numeral,0,3,३,३,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N04,numeral,0,4,४,४,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N05,numeral,0,5,५,५,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N06,numeral,0,6,६,६,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N07,numeral,0,7,७,७,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N08,numeral,0,8,८,८,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N09,numeral,0,9,९,९,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
+N10,numeral,0,0,०,०,,"Gibson, Reading Sanskrit, App. 3.2 numerals (PDF p. 2)",numeral present in PDF text layer
