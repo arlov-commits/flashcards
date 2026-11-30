@@ -26,11 +26,12 @@ Leitner cards for Luke Gibson, *Reading Sanskrit* (Columbia UP, 2025), Appendix 
 ## Card design
 - Geometry from the MSOD Pāli / artful-terms cards: 63.5 x 49 mm, US Letter landscape, 4 x 4, fronts column-first,
   backs mirrored, print duplex FLIP ON SHORT EDGE. Black and white.
-- Two stacks, each starting on a fresh sheet:
+- One direction only (Xiu, 2026-11-29): the A "read it" stack, 9 sheets / 18 pages. The B "write it" stack is
+  still in the script behind `--both` (it then follows A from a fresh sheet, pp. 19–36).
   A "read it" (PDF pp. 1–18, sheets 1–9): front = Devanāgarī, large, centred on its ink -> back = IAST + spelled-out
   cluster (e.g. क् + ष for kṣa). Numerals: front १ -> back 1.
-  B "write it" (PDF pp. 19–36, sheets 10–18): front = IAST -> back = Devanāgarī + spelled-out cluster.
-  Sheets 9 and 18 hold 15 cards (143 = 8 x 16 + 15).
+  B "write it" (only with --both; pp. 19–36): front = IAST -> back = Devanāgarī + spelled-out cluster.
+  The last sheet of each stack holds 15 cards (143 = 8 x 16 + 15).
 - No corner marks on either side (Xiu, 2026-11-29: no class tag, no audit mark).
 
 ## Checks
@@ -51,6 +52,5 @@ Leitner cards for Luke Gibson, *Reading Sanskrit* (Columbia UP, 2025), Appendix 
   not committed, per durable-workspace rules on regenerable output).
 
 ## Open items (provisional until Xiu decides)
-- Both directions printed (read it + write it). Drop the B stack (pp. 19–36) if only recognition is wanted.
 - The spelled-out line on the backs (क् + ष) is Claude's addition, not in the book; mechanical, from the IAST.
-- Not yet printed on a real printer: check sheet 1 alignment before printing all 18.
+- Not yet printed on a real printer: check sheet 1 alignment before printing all 9.

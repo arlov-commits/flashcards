@@ -1,5 +1,6 @@
 # ligature_cards_pdf.py
-# Version 1.1 (v1.1: Tiro Devanagari Sanskrit, draws the `render` column; no corner tags or audit marks, per Xiu)
+# Version 1.2 (v1.1: Tiro Devanagari Sanskrit, `render` column, no corner marks; v1.2: read-it stack only by default,
+#   per Xiu 2026-11-29; add --both to also print the write-it stack)
 # Prints double-sided Leitner cards for the Reading Sanskrit Devanāgarī ligatures (App. 3.3) and numerals (App. 3.2).
 # Each CSV row gives two cards; all A cards print first, then all B cards from a fresh sheet, so they cut into two stacks:
 #   A "read it":  front = Devanāgarī (large, centred on its ink)  ->  back = IAST (italic 15 pt, as the MSOD Pāli deck)
@@ -12,7 +13,7 @@
 # conjuncts appear as in the book. Font: Tiro Devanagari Sanskrit (Tiro Typeworks, OFL, from github.com/google/fonts
 # ofl/tirodevanagarisanskrit) — same designers (Hudson & Ross) as the book's Adobe Devanagari; where it stacks a
 # cluster the book writes with a half letter, the CSV `render` column carries a ZWJ (see ligature_rows.py).
-# Usage: python3 -I ligature_cards_pdf.py <cards.csv> <TiroDevanagariSanskrit-Regular.ttf> <out.pdf>
+# Usage: python3 -I ligature_cards_pdf.py <cards.csv> <TiroDevanagariSanskrit-Regular.ttf> <out.pdf> [--both]
 import csv, sys
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont as FTFont
@@ -25,6 +26,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
 src, deva_font, dst = sys.argv[1], sys.argv[2], sys.argv[3]
+KINDS = ("A", "B") if "--both" in sys.argv[4:] else ("A",)
 CARD_W, CARD_H = 2.5 * 25.4, 49.0
 PAGE_W, PAGE_H = [v / mm for v in landscape(letter)]
 COLS, ROWS = 4, 4
@@ -161,7 +163,7 @@ per = COLS * ROWS
 c = canvas.Canvas(dst, pagesize=landscape(letter))
 c.setTitle("Reading Sanskrit: Devanāgarī ligatures and numerals, Leitner cards")
 sheets = 0
-for kind in ("A", "B"):                         # each stack starts on a fresh sheet
+for kind in KINDS:                               # each stack starts on a fresh sheet
     for p in range(0, len(rows), per):
         sheet = rows[p:p + per]
         for i, r in enumerate(sheet):
@@ -172,4 +174,4 @@ for kind in ("A", "B"):                         # each stack starts on a fresh s
         c.showPage()
         sheets += 1
 c.save()
-print(f"{2 * len(rows)} cards on {sheets} sheets ({2 * sheets} pages) -> {dst}")
+print(f"{len(KINDS) * len(rows)} cards on {sheets} sheets ({2 * sheets} pages) -> {dst}")
